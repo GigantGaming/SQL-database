@@ -1,6 +1,5 @@
 Flask
-psycopg[binary]
+PyMySQL
 argon2-cffi
 python-dotenv
 gunicorn
-mysql
