@@ -1,0 +1,5 @@
+Flask
+psycopg[binary]
+argon2-cffi
+python-dotenv
+gunicorn
