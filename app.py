@@ -9,7 +9,7 @@ from flask import (
     flash
 )
 
-from database import UserDatabase
+from SQLdatabase import UserDatabase
 from pymysql.err import IntegrityError
 from dotenv import load_dotenv
 import os
