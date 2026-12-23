@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>User Login System</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>My Website</h1>
+
+        {% with messages = get_flashed_messages() %}
+            {% if messages %}
+
+                {% for message in messages %}
+                    <p class="message">{{ message }}</p>
+                {% endfor %}
+
+            {% endif %}
+        {% endwith %}
+
+
+        <!-- Registration -->
+
+        <div class="form-box">
+
+            <h2>Create Account</h2>
+
+            <form action="/register" method="POST">
+
+                <input
+                    type="text"
+                    name="username"
+                    placeholder="Enter username"
+                    required
+                >
+
+                <input
+                    type="password"
+                    name="password"
+                    placeholder="Create password"
+                    minlength="8"
+                    required
+                >
+
+                <button type="submit">
+                    Register
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <!-- Login -->
+
+        <div class="form-box">
+
+            <h2>Login</h2>
+
+            <form action="/login" method="POST">
+
+                <input
+                    type="text"
+                    name="username"
+                    placeholder="Enter username"
+                    required
+                >
+
+                <input
+                    type="password"
+                    name="password"
+                    placeholder="Enter password"
+                    required
+                >
+
+                <button type="submit">
+                    Login
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
