@@ -35,15 +35,16 @@ def home():
 
 
 # Registration
-@app.route("/register", methods=["POST"])
+@app.route("/register", methods=["GET","POST"])
 def register():
-
+    if request.method = "GET":
+        return render_template("login_form.html")
     username = request.form.get("username", "").strip()
     password = request.form.get("password", "")
 
     if not username or not password:
         flash("Please enter username and password.")
-        return render_template("login_form.html")
+        return rende_template("login_form.html")
 
     if len(password) < 8:
         flash("Password must be at least 8 characters.")
@@ -68,9 +69,10 @@ def register():
 
 
 # Login
-@app.route("/login", methods=["POST"])
+@app.route("/login", methods=["GET", "POST"])
 def login():
-
+    if request.method == "GET":
+        return render_template("login_form.html")
     username = request.form.get("username", "").strip()
     password = request.form.get("password", "")
 
