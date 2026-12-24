@@ -38,7 +38,7 @@ def home():
 @app.route("/register", methods=["GET","POST"])
 def register():
     if request.method == "GET":
-        return render_template("login_form.html")
+        return render_template("login_form.html", mode="signup")
     username = request.form.get("username", "").strip()
     password = request.form.get("password", "")
 
@@ -72,7 +72,7 @@ def register():
 @app.route("/login", methods=["GET", "POST"])
 def login():
     if request.method == "GET":
-        return render_template("login_form.html")
+        return render_template("login_form.html", mode="login")
     username = request.form.get("username", "").strip()
     password = request.form.get("password", "")
 
