@@ -4,93 +4,95 @@
 
 <head>
     <meta charset="UTF-8">
-
     <meta name="viewport"
           content="width=device-width, initial-scale=1.0">
 
-    <title>User Login System</title>
+    <title>Authentication | MEGA</title>
 
     <link rel="stylesheet"
           href="{{ url_for('static', filename='style.css') }}">
-
 </head>
 
 <body>
 
-    <div class="container">
+    <div class="auth-container">
 
-        <h1>My Website</h1>
+        <a href="/" class="back-link">← Back to Home</a>
 
-        {% with messages = get_flashed_messages() %}
-            {% if messages %}
+        <div class="auth-card">
 
+            <div class="brand">MEGA<span>.</span></div>
+
+            {% with messages = get_flashed_messages() %}
                 {% for message in messages %}
                     <p class="message">{{ message }}</p>
                 {% endfor %}
+            {% endwith %}
+
+
+            {% if mode == "login" %}
+
+                <h1>Welcome Back</h1>
+                <p class="subtitle">
+                    Login to continue your journey.
+                </p>
+
+                <form action="/login" method="POST">
+
+                    <label>Username</label>
+                    <input type="text"
+                           name="username"
+                           placeholder="Enter username"
+                           required>
+
+                    <label>Password</label>
+                    <input type="password"
+                           name="password"
+                           placeholder="Enter password"
+                           required>
+
+                    <button type="submit">Login</button>
+
+                </form>
+
+                <p class="switch-text">
+                    Don't have an account?
+                    <a href="/signup">Create Account</a>
+                </p>
+
+
+            {% elif mode == "signup" %}
+
+                <h1>Create Account</h1>
+                <p class="subtitle">
+                    Join MEGA and get started.
+                </p>
+
+                <form action="/register" method="POST">
+
+                    <label>Username</label>
+                    <input type="text"
+                           name="username"
+                           placeholder="Choose username"
+                           required>
+
+                    <label>Password</label>
+                    <input type="password"
+                           name="password"
+                           placeholder="Create password"
+                           minlength="8"
+                           required>
+
+                    <button type="submit">Sign Up</button>
+
+                </form>
+
+                <p class="switch-text">
+                    Already have an account?
+                    <a href="/login">Login</a>
+                </p>
 
             {% endif %}
-        {% endwith %}
-
-
-        <!-- Registration -->
-
-        <div class="form-box">
-
-            <h2>Create Account</h2>
-
-            <form action="/register" method="POST">
-
-                <input
-                    type="text"
-                    name="username"
-                    placeholder="Enter username"
-                    required
-                >
-
-                <input
-                    type="password"
-                    name="password"
-                    placeholder="Create password"
-                    minlength="8"
-                    required
-                >
-
-                <button type="submit">
-                    Register
-                </button>
-
-            </form>
-
-        </div>
-
-
-        <!-- Login -->
-
-        <div class="form-box">
-
-            <h2>Login</h2>
-
-            <form action="/login" method="POST">
-
-                <input
-                    type="text"
-                    name="username"
-                    placeholder="Enter username"
-                    required
-                >
-
-                <input
-                    type="password"
-                    name="password"
-                    placeholder="Enter password"
-                    required
-                >
-
-                <button type="submit">
-                    Login
-                </button>
-
-            </form>
 
         </div>
 
