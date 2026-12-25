@@ -44,7 +44,7 @@ def home():
     return render_template("index.html")
 
 # World Chat Page
-@app.route("/megaChat")
+@app.route("/worldChat")
 def world_chat():
     return render_template("worldChat.html")
 
