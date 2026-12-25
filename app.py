@@ -79,9 +79,11 @@ def login():
     try:
 
         if db.verify_user(username, password):
-
+            user = db.verify_user(username, password)
+            
             session.clear()
             session["username"] = username
+            session["user_id"] = user["id"]
 
             return redirect(url_for("dashboard"))
 
