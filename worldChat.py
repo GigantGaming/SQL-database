@@ -3,7 +3,7 @@ import random
 import time
 from collections import deque
 from threading import Lock
-from flask import request
+from flask import Flask, request
 from flask_socketio import emit
 app = Flask(__name__)
 
