@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #bbbbbb;
+}
+
+header {
+    width: 100%;
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    padding: 0 5%;
+    justify-content: space-between;
+    background: #fff;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: auto;
+    font-size: 20px;
+    font-weight: bold;
+    color: #142b4a;
+}
+
+.logo img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+/* Navbar  */
+.navbar {
+    display: flex;
+    align-items: center;
+    margin-right: 25px;
+    gap:14px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #474469;
+    font-size: 14px;
+    font-weight: 500;
+    transition: o.3s;
+}
+.navbar a:hover {
+    color: #2563eb;
+    font-weight: 550;
+}
+
+.header-buttons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.login-btn {
+    text-decoration: none;
+    color: #1e293b;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.signup-btn {
+    text-decoration: none;
+    color: #1e1e1e;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+main {
+    width: 100%;
+}
+
+.hero {
+    width: 100%;
+    min-height: flex;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: left;
+    padding: 60px 20px;
+    background-image: linear-gradient(rgba(10, 20, 40, 0.65),
+     rgba(10,20,40, 0.65)),
+     url("https://i.ibb.co/wZ3y274C/file-00000000cef882088e2268038c484d6f.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #fff;
+}
+
+.hero-box {
+    max-width: 850px;
+}
+
+.hero-box h1 {
+    width: 90%;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-box p {
+    width: 40%;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #e2e8f0;
+    margin-bottom: 35px;
+}
+
+.start-btn {
+    background: #2563eb;
+    text-decoration: none;
+    padding: 13px 30px;
+    border-radius: 8px;
+    color: #fff;
+    border: 1px solid #0f0f0f;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.start-btn:hover {
+    background: #1d4ed8;
+    transition: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 h2 p {
+        width: 100%;
+    }
+}
+
+/* ========================
+    LATEST UPDATES
+======================== */
+.updates-section {
+    padding: 90px 5%;
+    background: #fff;
+}
+
+.section-top {
+    background: #e75e5e;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    padding: 10px 20px 0px 20px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.section-top:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.8);
+
+}
+
+/* UPDATE CARD */
+.update-card {
+    background: #fff;
+    border: solid 1px #29292b;
+    border-radius: 20px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+.update-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.8);
+}
+
+.update-image, .update-video {
+    height: 210px;
+    position: relative;
+    background: #172033;
+}
+
+.update-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.update-video iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.update-label {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: #d9a441;
+    color: #172033;
+    padding: 8px 12px;
+    font-size: 10px;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.update-content {
+    padding: 22px;
+}
+
+.update-date {
+    font-size: 14px;
+    color: #000000;
+    letter-spacing: 1px;
+    font-weight: bold;
+}
+
+.update-content h3 {
+    font-size: 21px;
+    margin: 13px 0;
+    color: #172033;
+}
+
+.update-content p {
+    color: #7b8491;
+    line-height: 1.8;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.update-link {
+    color: #173c66;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+footer {
+    background: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 30px;
+}
