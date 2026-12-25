@@ -3,3 +3,5 @@ PyMySQL
 argon2-cffi
 python-dotenv
 gunicorn
+Flask-SocketIO
+simple-websocket
