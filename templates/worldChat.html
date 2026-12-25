@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF=8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>World Chat</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    </head>
+
+    <body>
+        <div class="chat-container">
+            <!-- header -->
+             <header class="header">
+                <div class="logo"> <img src="https://i.ibb.co/sJvLpsgh/1791259560418.jpg" alt="MEGA Logo">
+                    <span>Mega</span>
+                </div>
+
+                <div class="header-containt">
+                    <div>
+                        <h2>World Chat</h2>
+                        <p>Connect with the world</p>
+                    </div>
+                </div>
+
+                <div class="online">
+                    <span class="online-dot"></span>
+                    <span id="online-count">0</span> Online
+                </div>
+             </header>
+
+
+             <!-- Chat Information  -->
+              <div class="chat-info">
+
+                <h3>Global Public Room</h3>
+                <p>Everyone connected can see your messages.</p>
+
+                <div class="username">
+                    You are: <strong id="username">Connectiong...</strong>
+                </div>
+              </div>
+
+              <!-- Messages  -->
+               <main id="messages" class="messages">
+                <div class="welcome-message">
+                    Welcome to World Chat!
+                    <br>
+                    Start a conversation with the world.
+                </div>
+               </main>
+
+               <!-- Input  -->
+                <form id="chat-form" class="chat-form">
+                    <input
+                        type="text"
+                        id="message-input"
+                        placeholder="Write your message..."
+                        maxlength="500"
+                        autocomplete="off"
+                        required
+                    >
+                    
+                    <button type="submit" id=send-button">Send</button>
+                </form>
+
+                <footer>Be respectful. Never share personal information.</footer>
+        </div>
+
+        
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+    </body>
+</html>
