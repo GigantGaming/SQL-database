@@ -4,7 +4,8 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>MEGA Analytics</title>
-        <link rel="stylesheet" href="static/home.css">
+        <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css'>
     </head>
     <body>
         <!-- Header  -->
@@ -15,8 +16,8 @@
             </div>
             <nav class="navbar">
                 <a href="#">New</a>
-                <a href="#">About Us</a>
-                <a href="#">Contact</a>
+                <a href="/about">About Us</a>
+                <a href="/about">Contact</a>
             </nav>
         {% if session.get('user_id') %}
 
@@ -32,6 +33,7 @@
                 <a href="/login" class="login-btn">Login</a>
                 <a href="/register" class="signup-btn">Register</a>
             </div>
+        {% endif %}
         </header>
 
         <!-- Main -->
