@@ -1,289 +1,95 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Free Fire Tournament</title>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MEGA Analytics</title>
+        <link rel="stylesheet" href="static/home.css">
+    </head>
+    <body>
+        <!-- Header  -->
+        <header>
+            <div class="logo">
+                <img src="https://i.ibb.co/sJvLpsgh/1791259560417.jpg" alt="MEGA Logo">
+                <span>MEGA</span>
+            </div>
+            <nav class="navbar">
+                <a href="#">New</a>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+            </nav>
+        {% if session.get('user_id') %}
 
-<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+            <div class="header-buttons">
+                <a href="/dashboard" class="login-btn">Profile</a>
+                <a href="/logout" class="signup-btn">Logout</a>
+            </div>
+            
 
-<style>
+        {% else %}
 
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:'Orbitron',sans-serif;
-}
+            <div class="header-buttons">
+                <a href="/login" class="login-btn">Login</a>
+                <a href="/register" class="signup-btn">Register</a>
+            </div>
+        </header>
 
-body{
-background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
-color:white;
-min-height:100vh;
-}
-/* SIDE MENU */
-.navbar {
-  display: flex;
-  background: linear-gradient(158deg, #000000, #05f5c6);
-  color: #fff;
-  font-weight: bold;
-  padding: 20px 25px;
-  justify-content: space-between;
-}
+        <!-- Main -->
+        <main>
+            <section class="hero">
+                <div class="hero-box">
+                    <h1>We are Here</h1>
+                    <h2>Enjoing our Life</h2>
+                    <p>We are starting our new project on this
+                    Are you this ? if not Then try once!
+                    We play togethor do you need?We can guide you.</p>
+                    <a href="/megaChat" class="start-btn">Start Chat!</a>
+                </div>
+            </section>
 
+            <!-- New Update is runing -->
+            <div class="updates-section" id="updates">
+                <div class="section-top">
+                    <h2><spane>New</spane> Latest Update</h2>
+                    <p>Current Update is good and in this new update in <span class="highlight">Game came a New Map</span> with
+                    high diiculty.</p>
+                </div>
+                <div class="update-card">
+                    <!-- Images Link  -->
+                    <div class="update-image">
+                        <img src="https://i.ibb.co/CKDjzLzb/1798215446592.jpg" alt="Website update">
+                        <span class="update-label">NEW UPDATE</span>
+                    </div>
+                    <!-- ABOUTE Updates  -->
+                    <div class="update-content">
+                        <span class="update-date">1 January 2027 New Year</span>
+                    </div>
+                </div>
+            </div>
 
+            <!-- UPDATE 2 VIDEO  -->
+            <div class="update-card">
+                <div class="update-video">
+                    <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+                    title="MEGA Update Video"
+                    allowfullscreen></iframe> 
+                </div>
+                <div class="update-content">
+                    <span class="update-date">VIDEO UPDATE</span>
+                    <h3>Watch Our Latest Video</h3>
+                    <p>Watch our latest announcement and discover what's New
+                        on our platform.
+                    </p>
+                    <a href="https://youtube.com/"
+                    target="_blank" class="update-link">Watch Video <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </main>
 
-.menu{
-    position: fixed;
-    top: 0;
-    right: -260px;
-    width: 200px;
-    height: 100vh;
-    background: rgba(0,0,0,0.8);
-    padding-top: 0px;
-    transition: 0.4s ease;
-    z-index: 999;
-}
-
-.menu h2{
-  margin: 0;
-  padding: 15px 22px;
-  color: #fd7f10;
-  font-size: 20px;
-  border-bottom: 2px solid rgba(255,255,255,0.2);
-}
-
-.menu p{
-  background: white;
-  margin-top: 80px;
-  padding: 12px 22px;
-  color: #000000;
-  font-weight: bold;
-}
-
-.menu a{
-    display: block;
-    padding: 12px 22px;
-    color: #fff;
-    text-decoration: none;
-    font-size: 14px;
-    border-bottom: 2px solid rgba(255,255,255,0.1);
-}
-.menu a:hover{
-    background: #00ffcc;
-    color: #000;
-}
-
-
-/* OVERLAY */
-.overlay{
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100vh;
-    background: rgba(0,0,0,0.6);
-    display: none;
-    z-index: 998;
-}
-
-.title{
-  font-weight: bold;
-  color: #fff835;
-  margin: 20px 10px;
-  text-align: left;
-}
-/* Logo */
-.logo img{
-  width: 360px;
-  height: 100px;
-  margin-top: 10px;
-  border: 3px solid #ff0808;
-  border-radius: 60px;
-}
-/* HERO */
-
-.hero{
-  display:flex;
-  flex-direction:column;
-  align-items:centerbackground-image: url("https://i.ibb.co/39r1mhqh/1772992292322.jpg");
-  text-align:center;
-  align-items: center;
-  height:85vh;
-}
-
-.hero h1{
-  font-size:40px;
-  color:#00ffd0;
-  text-shadow:0 0 20px #00ffd0;
-}
-
-.hero h2{
-  margin-top:1px;
-  font-size:22px;
-}
-
-.hero h5{
-  margin:15px 8px;
-  padding: 20px 10px;
-  max-width:500px;
-  font-size:14px;
-  border: 2px outset #ffe802;
-  color:#ccc;
-}
-
-.hero p{
-  margin-top: 40px;
-  word-spacing: 10px;
-  font-family: cursive;
-}
-/* BUTTON */
-
-.btn{
-  margin-top:35px;
-  height: 50px;
-  width: 260px;
-  padding:14px 25px;
-  background:#00ffd0;
-  color:black;
-  border:none;
-  border-radius:30px;
-  font-size:15px;
-  cursor:pointer;
-  box-shadow:0 0 15px #00ffd0;
-}
-
-.description{
-    background: linear-gradient(150deg, #90f5ff, #000000);
-    color:white;
-    margin: 30px 20px;
-    padding:20px;
-    border-radius:10px;
-    border: 2px inset #ff1616;
-    width:90%;
-}
-
-.row{
-    display:flex;
-    margin:8px 0;
-}
-
-.key{
-    width:70px;
-    font-weight:bold;
-}
-
-.value{
-    flex:1;
-    font-size: 12px;
-}
-
-/* FOOTER */
-
-.footer{
-  text-align:center;
-  font-size:12px;
-  color:#aaa;
-  padding:15px;
-}
-
-</style>
-</head>
-
-<body>
-
-<!-- NAVBAR -->
-
-<div class="navbar">
-  <div class="logo">FREE FIRE ESPORTS</div>
-  <div class="menu-btn" onclick="toggleMenu()">☰</div>
-
-</div>
-<div class="overlay" id="overlay" onclick="closeMenu()"></div>
-
-
-
-<!-- SIDE MENU -->
-<div class="menu" id="menu">
-  <p>OAA-Team</p>
-  <a href="/tournaments">🏆 Tournaments</a>
-{% if user %}
-  <a href="/dashboard">👤 Profile</a>
-  <a href="/logout">🚪 Logout</a>
-{% else %}
-  <a href="/login">🔐 Login</a>
-  <a href="/register">📝 Register</a>
-{% endif %}
-<a href="/about">ℹ About</a>
-</div>
-
-<!-- HERO SECTION -->
-<div class="title">
-  <h2>Welcome Players</h2>
-</div>
-
-<div class="logo">
-  <img src="https://i.ibb.co/JR9dMyfy/1776003893653.jpg" alt="Title Logo!">
-</div>
-<div class="hero">
-  <h1>FREE FIRE TOURNAMENT</h1>
-
-  <h2>Ultimate Esports Battle</h2>
-
-  <h5>
-  Join India's most exciting Free Fire competition.Fair play, real esports experience and exciting prizes.
-  </h5>
-
-<a href="https://t.me/OAAsHelp_bot" target="_blank">
-    <button class="btn">🔗 Connect Telegram</button>
-</a>
-  
-  <p><strong>[ Mr.MegaTON ]</strong> proudly presents<br><strong> [ OAA-मित्रः ]</strong> </p>
-  <p>A competitive Free Fire MAX tournament designed to showcase the best talent in the region. We are looking for the next generation of top-tier squads to claim the title of Champion.</p>
-</div>
-<div class="description">
-
-  <h3>Tournament Overview</h3>
-
-  <div class="row">
-    <span class="key">Game:</span>
-    <span class="value">Garena Free Fire MAX</span>
-  </div>
-
-  <div class="row">
-    <span class="key">Mode:</span>
-    <span class="value">Battle Royale - Solo / Lone Wolf</span>
-  </div>
-
-</div>
-
-<div class="footer">
-© 2026 Free Fire Tournament
-</div>
-
-
-<script>
-function toggleMenu(){
-    let menu = document.getElementById("menu");
-    let overlay = document.getElementById("overlay");
-
-    if(menu.style.right === "0px"){
-        closeMenu();
-    } else {
-        menu.style.right = "0px";
-        overlay.style.display = "block";
-    }
-}
-
-function closeMenu(){
-    let menu = document.getElementById("menu");
-    let overlay = document.getElementById("overlay");
-
-    menu.style.right = "-260px";
-    overlay.style.display = "none";
-}
-</script>
-
-</body>
-  </html>
-  
+        
+        <!-- Footer  -->
+         <footer>
+            <p>Copyright 2026 My Website</p>
+         </footer>
+    </body>
+</html>
