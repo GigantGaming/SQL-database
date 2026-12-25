@@ -9,6 +9,8 @@ from flask import (
     flash
 )
 
+from flask_socketio import SocketIO
+from worldChat import register_worldChat
 from SQLdatabase import UserDatabase
 from pymysql.err import IntegrityError
 from dotenv import load_dotenv
@@ -19,6 +21,14 @@ load_dotenv()
 app = Flask(__name__)
 
 app.secret_key = os.getenv("SECRET_KEY")
+
+socketio = SocketIO(
+    app,
+    async_mode="threading",
+    cors_allowed_origins=[]
+)
+# Register world chat event
+register_worldChat(socketio)
 
 db = UserDatabase()
 
@@ -32,6 +42,11 @@ db.create_table()
 def home():
 
     return render_template("index.html")
+
+# World Chat Page
+@app.route("/megaChat")
+def world_chat():
+    return render_template("worldChat.html")
 
 
 # Registration
