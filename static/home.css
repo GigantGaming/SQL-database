@@ -82,18 +82,26 @@ main {
 .hero {
     width: 100%;
     min-height: 85vh;
+
     display: flex;
     align-items: center;
     justify-content: flex-start;
-    text-align: left;
-    padding: 60px 20px;
-    background-image: linear-gradient(rgba(10, 20, 40, 0.65),
-     rgba(10,20,40, 0.65)),
-     url("https://i.ibb.co/wZ3y274C/file-00000000cef882088e2268038c484d6f.png");
-    background-size: cover;
+
+    padding: 60px 30px;
+
+    background-image:
+        linear-gradient(
+            rgba(10, 20, 40, 0.35),
+            rgba(10, 20, 40, 0.35)
+        ),
+        url("https://i.ibb.co/wZ3y274C/file-00000000cef882088e2268038c484d6f.png");
+
+    background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
-    color: #fff;
+    background-color: #0a1428;
+
+    color: white;
 }
 
 .hero-box {
@@ -133,7 +141,14 @@ main {
 }
 
 @media (max-width: 768px) {
-    .hero-content h1 h2 p {
+    .hero {
+        min-height: 65vh;
+        padding: 30px 15px;
+    }
+
+    .hero-box h1,
+    .hero-box h2,
+    .hero-box p {
         width: 100%;
     }
 }
