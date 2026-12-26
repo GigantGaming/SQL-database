@@ -144,7 +144,7 @@ main {
     transition: translateY(-3px);
 }
 
-@media (max-width: 838px) {
+@media (max-width: 1168px) {
 
     .hero {
         min-height: 60vh;
@@ -162,7 +162,7 @@ main {
     }
 
     .hero-box p {
-        font-size: 18px;
+        font-size: 16px;
     }
 }
 
