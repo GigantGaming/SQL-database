@@ -39,7 +39,7 @@ header {
 .navbar {
     display: flex;
     align-items: center;
-    margin-right: 25px;
+    margin-right: 20px;
     gap:10px;
 }
 
@@ -101,7 +101,7 @@ main {
 }
 
 .hero-box h1 {
-    width: 90%;
+    width: 80%;
     font-size: 30px;
     font-weight: 800;
     letter-spacing: 2px;
