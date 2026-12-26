@@ -144,11 +144,11 @@ main {
     transition: translateY(-3px);
 }
 
-@media (max-width: 768px) {
+@media (max-width: 838px) {
 
     .hero {
         min-height: 60vh;
-        padding: 40px 35px;
+        padding: 15px 20px;
 
         background-position: center;
     }
