@@ -87,7 +87,7 @@ main {
     align-items: center;
     justify-content: flex-start;
 
-    padding: 100px 20%;
+    padding: 60px 80%;
     position: relative;
 
     background-image:
@@ -113,7 +113,7 @@ main {
 }
 
 .hero-box h1 {
-    width: 100%;
+    width: 80%;
     font-size: 38px;
     font-weight: 800;
     letter-spacing: 2px;
@@ -121,7 +121,7 @@ main {
 }
 
 .hero-box p {
-    width: 100%;
+    width: 70%;
     font-size: 17px;
     line-height: 1.8;
     color: #e2e8f0;
