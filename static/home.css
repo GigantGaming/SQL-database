@@ -81,7 +81,7 @@ main {
 
 .hero {
     width: 100%;
-    min-height: 90vh;
+    min-height: 80vh;
 
     display: flex;
     align-items: center;
@@ -147,7 +147,7 @@ main {
 @media (max-width: 768px) {
 
     .hero {
-        min-height: 75vh;
+        min-height: 60vh;
         padding: 40px 20px;
 
         background-position: center;
@@ -158,7 +158,7 @@ main {
     }
 
     .hero-box h1 {
-        font-size: 27px;
+        font-size: 24px;
     }
 
     .hero-box p {
