@@ -22,9 +22,9 @@ header {
 .logo {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 2px;
     margin-right: auto;
-    font-size: 20px;
+    font-size: 14px;
     font-weight: bold;
     color: #142b4a;
 }
@@ -40,13 +40,13 @@ header {
     display: flex;
     align-items: center;
     margin-right: 25px;
-    gap:14px;
+    gap:10px;
 }
 
 .navbar a {
     text-decoration: none;
     color: #474469;
-    font-size: 14px;
+    font-size: 12px;
     font-weight: 500;
     transition: o.3s;
 }
@@ -64,7 +64,7 @@ header {
 .login-btn {
     text-decoration: none;
     color: #1e293b;
-    font-size: 14px;
+    font-size: 13px;
     font-weight: 600;
 }
 
