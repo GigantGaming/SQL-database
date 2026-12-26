@@ -87,7 +87,7 @@ main {
     align-items: center;
     justify-content: flex-start;
 
-    padding: 100% 95%;
+    padding: 100% 100%;
     position: relative;
 
     background-image:
@@ -148,7 +148,7 @@ main {
 
     .hero {
         min-height: 50vh;
-        padding: 15px 45px;
+        padding: 25px 20px;
 
         background-position: center;
     }
