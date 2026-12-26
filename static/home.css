@@ -148,7 +148,7 @@ main {
 
     .hero {
         min-height: 60vh;
-        padding: 40px 20px;
+        padding: 40px 35px;
 
         background-position: center;
     }
@@ -158,11 +158,11 @@ main {
     }
 
     .hero-box h1 {
-        font-size: 24px;
+        font-size: 34px;
     }
 
     .hero-box p {
-        font-size: 15px;
+        font-size: 18px;
     }
 }
 
