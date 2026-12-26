@@ -81,7 +81,7 @@ main {
 
 .hero {
     width: 100%;
-    min-height: 85vh;
+    min-height: 80vh;
 
     display: flex;
     align-items: center;
@@ -109,7 +109,7 @@ main {
 }
 
 .hero-box h1 {
-    width: 90%;
+    width: 80%;
     font-size: 30px;
     font-weight: 800;
     letter-spacing: 2px;
