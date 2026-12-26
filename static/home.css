@@ -146,24 +146,15 @@ main {
 }
 
 @media (max-width: 768px) {
-
     .hero {
-        min-height: 75vh;
-        padding: 40px 20px;
-
-        background-position: center;
+        min-height: 65vh;
+        padding: 30px 15px;
     }
 
-    .hero-box {
-        max-width: 100%;
-    }
-
-    .hero-box h1 {
-        font-size: 27px;
-    }
-
+    .hero-box h1,
+    .hero-box h2,
     .hero-box p {
-        font-size: 15px;
+        width: 100%;
     }
 }
 
