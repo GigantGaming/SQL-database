@@ -8,8 +8,6 @@ const input = document.getElementById("message-input");
 let myName = "";
 
 const socket = io({
-    transports: ["polling"],
-    upgrade: false,
     reconnection: true,
     timeout: 20000
 });
