@@ -9,6 +9,8 @@ let myName = "";
 
 const socket = io({
     reconnection: true,
+    reconnectionAttempts: Infinity,
+    reconnectionDelay: 1000,
     timeout: 20000
 });
 
