@@ -25,7 +25,7 @@ app.secret_key = os.getenv("SECRET_KEY")
 socketio = SocketIO(
     app,
     async_mode="threading",
-    cors_allowed_origins=[]
+    cors_allowed_origins="*"
 )
 # Register world chat event
 register_worldChat(socketio)
